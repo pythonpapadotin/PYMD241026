@@ -1,0 +1,35 @@
+backend servers:-
+fastapi : AI Projects, Web Projects
+django : big project legacy, inbuild features, django admin
+flask : lightweight, test servers
+sanic : fast prototype framework
+etc
+
+What is Async?
+
+I/O work:-
+waiting for 3rd party api call
+querying the database
+making connections, etc etc
+
+# two tasks
+T1 task  needs cpu, I/O work(2 seconds)
+T2 task	 needs cpu, I/O work(1 seconds)
+
+# sequential
+T1 starts -> T1 completes -> T2 starts -> T2 completes
+total 3 seconds
+
+# conncurrent
+T1 starts -> T2 starts -> T2 completes -> T1 completes
+total 2 seconds
+
+
+FastAPI supports async
+Build Async APIs which can server more no of requests compared
+to sync APIs if there are waiting I/O things in the API functionality.
+
+
+
+
+
